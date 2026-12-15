@@ -1,0 +1,303 @@
+
+Python Practice
+================================ Python for FDE ======================================
+Python is A programming language is a language that allows humans to write instructions that a computer can execute.
+
+What is prograaming : set of instaructiuon to communicate 
+
+    
+1. High-Level Language
+
+Meaning: A programming language that is easy for humans to read, write, and understand.
+
+Python uses English-like instructions, so we don't need to write complex machine-level instructions directly.
+
+Example:
+
+print("Hello World")
+
+Output:
+
+Hello World
+
+Python makes programming easier for humans.
+
+Remember: High-level means human-friendly.
+
+2. Python is a dynamically typed programming language.
+    ==> Dynamic typing means that a variable name does not need an explicit type declaration 
+ex: a=10   here no need to mention like type declaration if it is C language,  int a = 10 we have to declare 
+
+
+3. Python is a interpreter language 
+ We call Python an interpreted language because its code is executed through an interpreter, no need to compile like c and java language 
+ The Python interpreter handles the compilation and execution process for you.
+ You don't normally need to compile the program manually.
+                                                                      
+===>complete programm execute flow
+   You write:
+
+        Python Source Code (.py)
+                 |
+                 ▼
+     ┌─────────────────────────┐
+     │                         │
+     │                         │
+     │  1. Compiler            │     
+     │     Source → Bytecode   │
+     │           |             │  ----> Interpreter 
+     │           ▼             │
+     │  2. Python Virtual      │
+     │     Machine (PVM)       │
+     │     Executes Bytecode   │
+     └─────────────────────────┘
+                 |
+                 ▼
+          Program Output
+
+Before writing code, it is good practice to create an algorithm
+An algorithm is a step-by-step procedure for solving a problem or completing a task.
+
+Before writing a program, you can understand the problem and decide the steps needed to solve it. Then, you translate those steps into Python code.
+
+Example: Add two numbers
+
+Step 1: Understand the problem
+
+We need to add two numbers and display the result.
+
+Step 2: Write the algorithm
+
+Start.
+Get the first number.
+Get the second number.
+Add the two numbers.
+Display the result.
+Stop.
+
+Step 3: Convert the algorithm into Python code
+
+num1 = 5
+num2 = 10
+
+result = num1 + num2
+
+print("Sum:", result)
+
+Ex: Prepare maggi 
+Algorithm (Step-by-Step Instructions)
+Start.
+Take a pan.
+Add water to the pan.
+Turn on the stove and boil the water.
+Add the Maggi noodles.
+Add the tastemaker.
+Cook for 2–3 minutes, stirring occasionally.
+Turn off the stove.
+Serve the Maggi in a bowl.
+Stop.
+Day-1 Identifier-variablle
+Identifier: A name used to identify a program element such as variables, functions, class etc..
+Variables: A name that refer to an object in memeory during execution
+Rules to define a varaibel or Identifier
+Use letter and digits and underscore_
+Never start identifier with digit
+Do not use python keywords as identifers ex: if, for etc..
+Do not use spaces hyphens -, in indentifier
+Better to use snake_case ex server_name, SERVER_NAME
+Aviod using python built-in functions name as variable names
+Keyword: python syntax
+#Key-word examples
+import keyword
+a=keyword.kwlist
+print(a)
+print(len(a))
+
+#keywords strictly not recommanded to use as varibles 
+['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']
+35
+if = 3
+print(if)
+  Cell In[11], line 1
+    if = 3
+       ^
+SyntaxError: invalid syntax
+Buit-in : built in function are ready to use
+import builtins
+print(dir(builtins))
+['ArithmeticError', 'AssertionError', 'AttributeError', 'BaseException', 'BaseExceptionGroup', 'BlockingIOError', 'BrokenPipeError', 'BufferError', 'BytesWarning', 'ChildProcessError', 'ConnectionAbortedError', 'ConnectionError', 'ConnectionRefusedError', 'ConnectionResetError', 'DeprecationWarning', 'EOFError', 'Ellipsis', 'EncodingWarning', 'EnvironmentError', 'Exception', 'ExceptionGroup', 'False', 'FileExistsError', 'FileNotFoundError', 'FloatingPointError', 'FutureWarning', 'GeneratorExit', 'IOError', 'ImportError', 'ImportWarning', 'IndentationError', 'IndexError', 'InterruptedError', 'IsADirectoryError', 'KeyError', 'KeyboardInterrupt', 'LookupError', 'MemoryError', 'ModuleNotFoundError', 'NameError', 'None', 'NotADirectoryError', 'NotImplemented', 'NotImplementedError', 'OSError', 'OverflowError', 'PendingDeprecationWarning', 'PermissionError', 'ProcessLookupError', 'PythonFinalizationError', 'RecursionError', 'ReferenceError', 'ResourceWarning', 'RuntimeError', 'RuntimeWarning', 'StopAsyncIteration', 'StopIteration', 'SyntaxError', 'SyntaxWarning', 'SystemError', 'SystemExit', 'TabError', 'TimeoutError', 'True', 'TypeError', 'UnboundLocalError', 'UnicodeDecodeError', 'UnicodeEncodeError', 'UnicodeError', 'UnicodeTranslateError', 'UnicodeWarning', 'UserWarning', 'ValueError', 'Warning', 'WindowsError', 'ZeroDivisionError', '_IncompleteInputError', '__IPYTHON__', '__build_class__', '__debug__', '__doc__', '__import__', '__loader__', '__name__', '__package__', '__spec__', 'abs', 'aiter', 'all', 'anext', 'any', 'ascii', 'bin', 'bool', 'breakpoint', 'bytearray', 'bytes', 'callable', 'chr', 'classmethod', 'compile', 'complex', 'copyright', 'credits', 'delattr', 'dict', 'dir', 'display', 'divmod', 'enumerate', 'eval', 'exec', 'execfile', 'filter', 'float', 'format', 'frozenset', 'get_ipython', 'getattr', 'globals', 'hasattr', 'hash', 'help', 'hex', 'id', 'input', 'int', 'isinstance', 'issubclass', 'iter', 'len', 'license', 'list', 'locals', 'map', 'max', 'memoryview', 'min', 'next', 'object', 'oct', 'open', 'ord', 'pow', 'print', 'property', 'range', 'repr', 'reversed', 'round', 'runfile', 'set', 'setattr', 'slice', 'sorted', 'staticmethod', 'str', 'sum', 'super', 'tuple', 'type', 'vars', 'zip']
+#buil-ins example
+len=4
+print(len)
+#when we use builtin no errro but better to aviod 
+4
+len =4
+print(len)
+print(len("FDE"))
+
+## its not hard rule but better practice to aviod cpnfilt with built ins dont use builtns as a variabels 
+4
+---------------------------------------------------------------------------
+TypeError                                 Traceback (most recent call last)
+Cell In[14], line 3
+      1 len =4
+      2 print(len)
+----> 3 print(len("FDE"))
+
+TypeError: 'int' object is not callable
+# we can test keyword
+import keyword
+print(keyword.iskeyword("if"))
+print(keyword.iskeyword("len"))
+#here is not a keyword len is built-in
+True
+False
+import builtins
+print("print" in dir(builtins))
+print("if" in dir(builtins))
+# if is keyword not a built in
+True
+False
+Note
+The same naming rules apply to both variables and identifiers in Python, because a variable name is an identifier.
+However, remember that not all identifiers are variable names. Identifiers can also name functions, classes, and other programming elements.
+# Example
+#example-1
+def my_function():
+   a=3
+   b=4
+   c= a+b
+   return(c)
+my_function()
+7
+Use letters and digits underscore_
+#valid Identifier
+customer_name = "Alex"
+age2 = 30
+_total = 500
+application_version = "1.0"
+Do not use space and Hyphen
+#Invalid Identifier
+2name = "Alex"       # Starts with a digit
+customer-name = "A"  # Hyphen is not allowed
+first name = "A"     # Contains a space
+  Cell In[2], line 2
+    2name = "Alex"       # Starts with a digit
+    ^
+SyntaxError: invalid decimal literal
+Never start identifier with digit
+2a=4
+print(2a)
+#Identifier newver start with digit
+  Cell In[5], line 1
+    2a=4
+    ^
+SyntaxError: invalid decimal literal
+Recap Below Rules for Defining Variables and Identifiers in Python
+## Rules for Defining Variables and Identifiers in Python
+
+#### 1. Use letters, digits, and underscores (`_`)
+
+Identifiers can contain letters (`A–Z`, `a–z`), digits (`0–9`), and underscores (`_`).
+
+**Examples:**
+
+```python
+server_name = "localhost"
+server123 = "test"
+_server = "production"
+```
+
+#### 2. Never start an identifier with a digit
+
+An identifier cannot begin with a digit.
+
+**Valid:**
+
+```python
+server1 = "localhost"
+name123 = "Python"
+```
+
+**Invalid:**
+
+```python
+1server = "localhost"
+123name = "Python"
+```
+
+#### 3. Do not use Python keywords as identifiers
+
+Python keywords such as `if`, `for`, `while`, `class`, and `def` cannot be used as variable names.
+
+**Invalid:**
+
+```python
+if = 10
+for = 20
+```
+
+**Valid alternatives:**
+
+```python
+if_value = 10
+for_count = 20
+```
+
+#### 4. Do not use spaces or hyphens (`-`) in identifiers
+
+Identifiers cannot contain spaces or hyphens.
+
+**Invalid:**
+
+```python
+server name = "localhost"
+server-name = "production"
+```
+
+**Valid:**
+
+```python
+server_name = "localhost"
+serverName = "production"
+```
+
+#### 5. Prefer `snake_case` for variable and function names
+
+Python's PEP 8 style guide recommends `snake_case` for variables and functions.
+
+**Examples:**
+
+```python
+server_name = "localhost"
+user_age = 25
+total_price = 100
+```
+
+**Note:** `SERVER_NAME` is also valid, but uppercase names are conventionally used for constants.
+
+```python
+MAX_RETRIES = 5
+DATABASE_NAME = "my_database"
+```
+
+#### 6. Avoid using Python built-in names as variable names
+
+Avoid naming variables after built-in functions, types, or objects, such as `print`, `list`, `str`, and `sum`, because doing so shadows the original built-in.
+
+**Not recommended:**
+
+```python
+print = 100
+list = [1, 2, 3]
+```
+
+After assigning these names, you may be unable to use the corresponding built-ins normally within that scope.
+
+**Recommended:**
+
+```python
+print_value = 100
+numbers = [1, 2, 3]
+```
+ 
